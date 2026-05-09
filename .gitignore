@@ -1,0 +1,29 @@
+# Large data files
+data/*.csv
+
+# Model binary files
+saved_models/*.pkl
+saved_models/*.joblib
+
+# Runtime metrics
+saved_models/training_metrics.csv
+
+# Node
+web/node_modules/
+
+# Python env/cache
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime data
+data/history/*
+data/reports/*
+data/uploads/*
+
+!data/history/.gitkeep
+!data/reports/.gitkeep
+!data/uploads/.gitkeep
+
+# Offline packages
+wheelhouse/
